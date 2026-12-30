@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "updated": "2026-12-30",
  "channels": [
   {
@@ -333,36 +333,6 @@
    "g": "قنوات عامة"
   },
   {
-   "name": "MBC 1",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "MBC 4",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "MBC 5",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "MBC العراق",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "MBC مصر",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "MBC مصر 2",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
    "name": "MTV لبنان",
    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8",
    "g": "قنوات عامة"
@@ -375,11 +345,6 @@
   {
    "name": "UTV العراق",
    "url": "https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "أصيل",
-   "url": "https://live.asil.tv/asiltv/index.m3u8",
    "g": "قنوات عامة"
   },
   {
@@ -408,16 +373,6 @@
    "g": "قنوات عامة"
   },
   {
-   "name": "البحرين",
-   "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "البحرين الدولية",
-   "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
    "name": "التناصح",
    "url": "https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8",
    "g": "قنوات عامة"
@@ -443,16 +398,6 @@
    "g": "قنوات عامة"
   },
   {
-   "name": "الريان",
-   "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "الريان القديمة",
-   "url": "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
    "name": "السودان",
    "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
    "g": "قنوات عامة"
@@ -463,23 +408,8 @@
    "g": "قنوات عامة"
   },
   {
-   "name": "الشارقة",
-   "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
    "name": "الشرق",
    "url": "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "الشرقية من كلباء",
-   "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "الشلال",
-   "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
    "g": "قنوات عامة"
   },
   {
@@ -490,16 +420,6 @@
   {
    "name": "القمر",
    "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "الكويت 1",
-   "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "الكويت 2",
-   "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
    "g": "قنوات عامة"
   },
   {
@@ -518,11 +438,6 @@
    "g": "قنوات عامة"
   },
   {
-   "name": "الوسطى",
-   "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
    "name": "الوطنية التونسية 1",
    "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
    "g": "قنوات عامة"
@@ -530,11 +445,6 @@
   {
    "name": "الوطنية التونسية 2",
    "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "بيج تايم بلس",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8",
    "g": "قنوات عامة"
   },
   {
@@ -548,16 +458,6 @@
    "g": "قنوات عامة"
   },
   {
-   "name": "شدا",
-   "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "عجمان",
-   "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
    "name": "عشتار",
    "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
    "g": "قنوات عامة"
@@ -568,11 +468,6 @@
    "g": "قنوات عامة"
   },
   {
-   "name": "عُمان",
-   "url": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
    "name": "فلسطين التعليمية",
    "url": "https://pbc.furrera.ps/PalestineEDU/index.m3u8",
    "g": "قنوات عامة"
@@ -580,16 +475,6 @@
   {
    "name": "قدسنا",
    "url": "https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "قطر",
-   "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
-   "g": "قنوات عامة"
-  },
-  {
-   "name": "قطر 2",
-   "url": "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8",
    "g": "قنوات عامة"
   },
   {
@@ -636,6 +521,196 @@
    "name": "وطن فلسطين",
    "url": "https://htvmada.mada.ps:4443/wattan/index.m3u8",
    "g": "قنوات عامة"
+  },
+  {
+   "name": "MBC 1",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC 4",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC 5",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC Persia",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC العراق",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC بوليوود",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC دراما",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC مصر",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC مصر 2",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC مصر دراما",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC مود",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "MBC+ دراما",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "أصيل",
+   "url": "https://live.asil.tv/asiltv/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "إذاعة الرياض",
+   "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "إذاعة السعودية",
+   "url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "إذاعة الشارقة",
+   "url": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "البحرين",
+   "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "البحرين الدولية",
+   "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الريان",
+   "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الريان القديمة",
+   "url": "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الشارقة",
+   "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الشرقية من كلباء",
+   "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الشلال",
+   "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "العربية English",
+   "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الكويت 1",
+   "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الكويت 2",
+   "url": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الكويت العربية",
+   "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "الوسطى",
+   "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "بيج تايم بلس",
+   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "روتانا M+",
+   "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "روتانا سينما السعودية",
+   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "روتانا كليب",
+   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "روتانا موسيقى",
+   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "شدا",
+   "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "عجمان",
+   "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "عُمان",
+   "url": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "قطر",
+   "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
+   "g": "القنوات الخليجية"
+  },
+  {
+   "name": "قطر 2",
+   "url": "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8",
+   "g": "القنوات الخليجية"
   },
   {
    "name": "MTA العربية",
@@ -1063,11 +1138,6 @@
    "g": "قنوات وثائقية"
   },
   {
-   "name": "الكويت العربية",
-   "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
-   "g": "قنوات وثائقية"
-  },
-  {
    "name": "عُمان الثقافية",
    "url": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
    "g": "قنوات وثائقية"
@@ -1113,26 +1183,6 @@
    "g": "قنوات أطفال"
   },
   {
-   "name": "MBC بوليوود",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
-   "g": "قنوات أفلام ومسلسلات"
-  },
-  {
-   "name": "MBC دراما",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
-   "g": "قنوات أفلام ومسلسلات"
-  },
-  {
-   "name": "MBC مصر دراما",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
-   "g": "قنوات أفلام ومسلسلات"
-  },
-  {
-   "name": "MBC+ دراما",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
-   "g": "قنوات أفلام ومسلسلات"
-  },
-  {
    "name": "آي فيلم العربية",
    "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8",
    "g": "قنوات أفلام ومسلسلات"
@@ -1163,11 +1213,6 @@
    "g": "قنوات أفلام ومسلسلات"
   },
   {
-   "name": "روتانا سينما السعودية",
-   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
-   "g": "قنوات أفلام ومسلسلات"
-  },
-  {
    "name": "زي أفلام",
    "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8",
    "g": "قنوات أفلام ومسلسلات"
@@ -1181,16 +1226,6 @@
    "name": "مرايا",
    "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8",
    "g": "قنوات أفلام ومسلسلات"
-  },
-  {
-   "name": "M+",
-   "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8",
-   "g": "قنوات موسيقى"
-  },
-  {
-   "name": "MBC مود",
-   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
-   "g": "قنوات موسيقى"
   },
   {
    "name": "أغاني أغاني",
@@ -1230,16 +1265,6 @@
   {
    "name": "راشد الماجد",
    "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
-   "g": "قنوات موسيقى"
-  },
-  {
-   "name": "روتانا كليب",
-   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
-   "g": "قنوات موسيقى"
-  },
-  {
-   "name": "روتانا موسيقى",
-   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
    "g": "قنوات موسيقى"
   },
   {
