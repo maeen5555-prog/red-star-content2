@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "updated": "2026-12-30",
  "channels": [
   {
@@ -1165,11 +1165,6 @@
   {
    "name": "روتانا سينما السعودية",
    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
-   "g": "قنوات أفلام ومسلسلات"
-  },
-  {
-   "name": "روتانا كلاسيك",
-   "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
    "g": "قنوات أفلام ومسلسلات"
   },
   {
