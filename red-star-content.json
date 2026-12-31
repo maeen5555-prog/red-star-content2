@@ -1,6 +1,6 @@
 {
- "version": 20,
- "updated": "2026-12-31",
+ "version": 21,
+ "updated": "2027-01-01",
  "channels": [
   {
    "name": "AL24 الإخبارية",
@@ -273,22 +273,22 @@
    "g": "قنوات أخبار"
   },
   {
-   "name": "المهرية",
+   "name": "المهرية الفضائية",
    "url": "https://starmenajo.com/hls/almahriah/index.m3u8",
    "g": "قنوات يمنية"
   },
   {
-   "name": "سبأ",
+   "name": "سبأ الفضائية",
    "url": "https://live.sabatv.net/abr-v3/master.m3u8",
    "g": "قنوات يمنية"
   },
   {
-   "name": "عدن",
+   "name": "عدن الفضائية",
    "url": "https://customer-h6nlsim38t0xocdo.cloudflarestream.com/ed483a974c7ccc6274e7776b738f23ea/manifest/video.m3u8",
    "g": "قنوات يمنية"
   },
   {
-   "name": "عدن المستقلة",
+   "name": "عدن المستقلة AIC",
    "url": "https://183.giatvcdn.com/ssh101/ssh101/aichdtv/playlist.m3u8",
    "g": "قنوات يمنية"
   },
@@ -298,8 +298,18 @@
    "g": "قنوات يمنية"
   },
   {
-   "name": "قناة عاد",
+   "name": "قناة عاد الفضائية",
    "url": "https://183.giatvcdn.com/giatv/giatv-tv3ad/tv3ad/playlist.m3u8",
+   "g": "قنوات يمنية"
+  },
+  {
+   "name": "قناة المكلا",
+   "url": "https://183.giatvcdn.com/ssh101/ssh101/mukallatv/playlist.m3u8",
+   "g": "قنوات يمنية"
+  },
+  {
+   "name": "قناة الغرفة",
+   "url": "https://183.giatvcdn.com/ssh101/ssh101/alghurfahtv/playlist.m3u8",
    "g": "قنوات يمنية"
   },
   {
