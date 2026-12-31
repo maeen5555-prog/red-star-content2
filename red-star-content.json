@@ -1,5 +1,5 @@
 {
- "version": 19,
+ "version": 20,
  "updated": "2026-12-31",
  "channels": [
   {
@@ -273,59 +273,34 @@
    "g": "قنوات أخبار"
   },
   {
-   "name": "الجمهورية",
-   "url": "https://www.youtube.com/watch?v=8oe5LRxcc00",
-   "g": "قنوات اليمن"
-  },
-  {
-   "name": "السعيدة",
-   "url": "https://www.youtube.com/watch?v=BilL5jy40UQ",
-   "g": "قنوات اليمن"
-  },
-  {
    "name": "المهرية",
    "url": "https://starmenajo.com/hls/almahriah/index.m3u8",
-   "g": "قنوات اليمن"
-  },
-  {
-   "name": "حضرموت",
-   "url": "https://www.youtube.com/watch?v=sTVfKVpQRZI",
-   "g": "قنوات اليمن"
+   "g": "قنوات يمنية"
   },
   {
    "name": "سبأ",
    "url": "https://live.sabatv.net/abr-v3/master.m3u8",
-   "g": "قنوات اليمن"
-  },
-  {
-   "name": "سهيل",
-   "url": "https://www.youtube.com/watch?v=ssnKb_RnHAI",
-   "g": "قنوات اليمن"
+   "g": "قنوات يمنية"
   },
   {
    "name": "عدن",
    "url": "https://customer-h6nlsim38t0xocdo.cloudflarestream.com/ed483a974c7ccc6274e7776b738f23ea/manifest/video.m3u8",
-   "g": "قنوات اليمن"
+   "g": "قنوات يمنية"
   },
   {
    "name": "عدن المستقلة",
    "url": "https://183.giatvcdn.com/ssh101/ssh101/aichdtv/playlist.m3u8",
-   "g": "قنوات اليمن"
-  },
-  {
-   "name": "قناة اليمن",
-   "url": "https://www.youtube.com/watch?v=0m8Pdkf70IA",
-   "g": "قنوات اليمن"
-  },
-  {
-   "name": "يمن اليوم",
-   "url": "https://video.yementdy.tv/hls/yementoday.m3u8",
-   "g": "قنوات اليمن"
+   "g": "قنوات يمنية"
   },
   {
    "name": "يمن شباب",
    "url": "https://yemenshabab.site:13334/app/live/ts:master.m3u8",
-   "g": "قنوات اليمن"
+   "g": "قنوات يمنية"
+  },
+  {
+   "name": "قناة عاد",
+   "url": "https://183.giatvcdn.com/giatv/giatv-tv3ad/tv3ad/playlist.m3u8",
+   "g": "قنوات يمنية"
   },
   {
    "name": "2M المغربية",
