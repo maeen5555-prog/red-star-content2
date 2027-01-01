@@ -1,5 +1,5 @@
 {
- "version": 27,
+ "version": 28,
  "updated": "2027-01-01",
  "channels": [
   {
@@ -49,6 +49,12 @@
    "url": "https://www.youtube.com/watch?v=r36ewa81nwI",
    "g": "باقة النجمة الحمراء",
    "src": "بث طيور الجنة الرسمي المباشر للأناشيد الإسلامية"
+  },
+  {
+   "name": "النجمة الحمراء التعليمية",
+   "url": "https://www.youtube.com/watch?v=lO13LF0vMUI",
+   "g": "باقة النجمة الحمراء",
+   "src": "دروس مدرسية رسمية وموثوقة • عين دروس ومدرستنا ونفهم وخان أكاديمي وغيرها"
   },
   {
    "name": "النجمة الحمراء إخبارية",
@@ -16216,6 +16222,1303 @@
     }
    ],
    "sourceKind": "nasheed"
+  },
+  "النجمة الحمراء التعليمية": {
+   "short": "تعليمية",
+   "tag": "دروس مدارس • رياضيات وعلوم وعربي وإنجليزي",
+   "mode": "playlist",
+   "sources": [
+    {
+     "label": "عين دروس • وزارة التعليم السعودية",
+     "channelId": "UCndb1LGM5oQJVhjh2NViU5g"
+    },
+    {
+     "label": "مدرستنا • وزارة التعليم المصرية",
+     "channelId": "UCnxju7_Ug6VbC6en6tBL6Aw"
+    },
+    {
+     "label": "نفهم • دروس مدرسية",
+     "channelId": "UChXGb5nQemm79sUjjll5Qkg"
+    },
+    {
+     "label": "خان أكاديمي • رياضيات وعلوم",
+     "channelId": "UC4a-Gbdw7vOaccHmFo40b9g"
+    },
+    {
+     "label": "Math Antics • رياضيات",
+     "channelId": "UCBuMwlP7kHkNxdPAqtFSJTw"
+    },
+    {
+     "label": "Amoeba Sisters • علوم",
+     "channelId": "UC1Njo3LBy53cOPngz6ArV8Q"
+    },
+    {
+     "label": "SciShow Kids • علوم للأطفال",
+     "channelId": "UC1Nj4gkoi_n5eCcrKCVOXKA"
+    },
+    {
+     "label": "Homeschool Pop • دروس مدرسية",
+     "channelId": "UCfPyVJEBD7Di1YYjTdS2v8g"
+    },
+    {
+     "label": "CrashCourse • دروس",
+     "channelId": "UCX6b17PVsYBQ0ip5gyeme-Q"
+    },
+    {
+     "label": "Kurzgesagt • علوم",
+     "channelId": "UCq8ZAAsI89IoJ-fn1gYpO3g"
+    },
+    {
+     "label": "تعلم مع زكريا • أطفال",
+     "channelId": "UCvcsixGPoO-LbxP-QoTFwdA"
+    },
+    {
+     "label": "Numberblocks • أرقام للأطفال",
+     "channelId": "UCPlwvN0w4qFSP1FllALB92w"
+    },
+    {
+     "label": "Nat Geo Kids • علوم للأطفال",
+     "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg"
+    },
+    {
+     "label": "Learn Bright • دروس مدرسية",
+     "channelId": "UCKCsVSA5THlkHbnkZTPm6-g"
+    },
+    {
+     "label": "Smile and Learn • تعليم أطفال",
+     "channelId": "UCxoDMG0tvaYO5Xobvtqw5nw"
+    },
+    {
+     "label": "Free School • تعليم",
+     "channelId": "UCebMFnw6WxozGmqGekJHOJg"
+    },
+    {
+     "label": "Generation Genius • علوم ورياضيات",
+     "channelId": "UCjxu5mHqZnVlb_8-Zjv-D1A"
+    }
+   ],
+   "items": [
+    {
+     "title": "مباشر | – السنة الثالثة مسار إدارة الأعمال - الخميس - الأسبوع الثامن عشر - الفصل الدراسي الأول",
+     "id": "lO13LF0vMUI",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "تعرف على شكل إمتحانات اللغة الإنجليزية \"دمج\" - النموذج الأول | الصف الثالث الإعدادي",
+     "id": "l6om4MH4oDk",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "Pre-IGCSE & IGCSE, What is the difference? - Dr. Margo Nabil | Nafham",
+     "id": "x3DCiLwnZvo",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Lunar phases | Earth and space science | Khan Academy",
+     "id": "CKNXeln5LUc",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Math Antics Clip: Long Division with 2-Digit Divisor #math #mathantics",
+     "id": "OUOx-5DF3PA",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Descripción general de los sistemas del cuerpo humano (actualizado en 2024)",
+     "id": "vBT7OCerfa0",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "New FOX Pavilion!",
+     "id": "0bD9hhImMd0",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "When Will Winter Begin?",
+     "id": "psQhnDWmiyE",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "Who is in the Bureaucracy?: Crash Course US Government #11",
+     "id": "gClQ3ZAiPQY",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Real Story Behind the Beast of Gévaudan",
+     "id": "kPSozFQMEZ4",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغاني تعليمية للأطفال مع ليلى  | عجلات الباص، الفواكه والخضروات والبيتزا والكثير",
+     "id": "zXF31yLAvUc",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Let's Count to 10! | Learn to Count for Kids Compilation | Numberblocks",
+     "id": "onbVCbqMKIA",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "Helen of Troy & Spooky Snake Facts 🐍 | Greeking Out Podcast | S6 E2 FULL EP | Nat Geo Kids",
+     "id": "KgVmJGjX8TQ",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "Nitrogen Cycle for Kids | STEM | Learn about the importance of nitrogen to the survival of life",
+     "id": "v5sQ1NtWJR0",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "AEIOU 🚀 Vowels for Kids 🎶 Songs and More",
+     "id": "OkbAIl5GfE8",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "Exploring Our Solar System - A FreeSchool Reader Read-Aloud Book For Kids (Solar System Book 1)",
+     "id": "TaqsdQADC6s",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "New Year's Science Activity Ball Drop and Tower Challenge Reel",
+     "id": "cY3ZA3NXOo0",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المسارالعام والصحة والحياة- السنة الثانية - الخميس - الأسبوع الثامن عشر- الفصل الدراسي الأول",
+     "id": "6Xlk1ywef98",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "مراجعة عامة | الرياضيات | الصف الثاني الإعدادي",
+     "id": "W57j5y9RUHM",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "When to Switch Systems? - Dr. Margo Nabil | Nafham",
+     "id": "fpNZMXmiLGk",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Stars (part 3) | Earth and space science | Khan Academy",
+     "id": "3Ev1w22uLCg",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Math Antics Exercises Channel",
+     "id": "TT1rhHEyusM",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Sistema nervioso",
+     "id": "JE0rxW9Np6c",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Art for Animals 2!",
+     "id": "kO38tHQiHrc",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "My Favorite Thanksgiving Side Dish Is…",
+     "id": "jgf_vCeeb8Y",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "Are There Limits to Presidential Power?: Crash Course US Government #10",
+     "id": "fMvfOWalNKE",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Māori Invasion of 1835",
+     "id": "WBQfpIq2-ew",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية الأرقام من 1 إلى 10 مع الحيوانات - عالم ليلى | Numbers Song Layla's World",
+     "id": "FaJ0lWDYbmk",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "New Years Eve Countdown for Kids | Learn to Count for Kids Compilation | Numberblocks",
+     "id": "g5gveaJmK9U",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "Behind the scenes of animal photo shoots! 📸🐵 | Nat Geo Kids",
+     "id": "3WiP0BSJ6z0",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL September 11",
+     "id": "h84dh_mThkQ",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "The World of Bugs for Kids 🐝🕷️",
+     "id": "BZndQQMAFOc",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "All About the Mayflower for Children: Learn  Facts About the Mayflower for Kids - FreeSchool",
+     "id": "sm7O4R1uN9s",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "New Year's Science Activity Ball Drop and Tower Challenge",
+     "id": "VrMEGhEJGHo",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المرحلة الثانوية – السنة الثالثة مسار الصحة والحياة - الخميس - الأسبوع الثامن عشر",
+     "id": "wVnON_oThNM",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "General Revision | Science | الصف الثالث الإعدادي",
+     "id": "QYqtMyVA5ls",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "What is \"Checkpoint\"? - Dr. Margo Nabil | Nafham",
+     "id": "sQY-jK2fp4I",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Stars (part 2) | Earth and space science | Khan Academy",
+     "id": "Ty2HMuufCXA",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Transformations - Math Antics",
+     "id": "61OPqIp9xkA",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Características de la vida",
+     "id": "yeKIYdS6qOs",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "New Fox Pavilion is DONE!!",
+     "id": "EmuHuFLN1pc",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "Inches, Feet, and Yards for Kids | Standard Measurements Lesson",
+     "id": "lDvnid95zLU",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "Why Are There Government Shutdowns?: Crash Course US Government #9",
+     "id": "Sg0cEn2-EzQ",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Cult That Drove a Whole City Insane",
+     "id": "QQXCC6o_LHU",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية الحروف الإجليزية - تعلم الإنجليزية مع ليلى  | ABCs Song",
+     "id": "KbkLXDVg2vw",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Painting by Numbers | Numberblocks COURSE - Level 2, Orange (S6 E1)",
+     "id": "7jiEeOVdwrY",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "We Built the World's Weirdest Bike | Mad Scientist Full Episode | Nat Geo Kids",
+     "id": "_g8iuGyEXos",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Ramadan for Kids",
+     "id": "xOpGakWZaVY",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "True Friends 💛 Humor, Empathy, Assertiveness and Forgiveness",
+     "id": "JyIT6FIwcDU",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "What is Snow for Children: How Do Snowflakes Form and Why Does it Snow for Kids - FreeSchool",
+     "id": "LE8agcLlma8",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Winter Solstice DIY Activity Reel",
+     "id": "yirfGVkugAY",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | التربية الفكرية ابتدائي - الخميس - الأسبوع الثامن عشر - الفصل الدراسي الأول",
+     "id": "iuR-YwC4Ufs",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "مراجعة عامة | الرياضيات | الصف الثالث الإعدادي",
+     "id": "4XHxNKXATTk",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "Cambridge, Edexcel & Oxford What is the difference between them? - Dr. Margo Nabil | Nafham",
+     "id": "IkQ8MvFCOXE",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Stars (part 1) | Earth and space science | Khan Academy",
+     "id": "GueLOnkCsDU",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Fractions on the Number Line - Math Antics",
+     "id": "pWJzqTYS8no",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Biomoléculas (Actualizado 2023)",
+     "id": "NbNYY-7v1aI",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "WONDER Gets A Branch",
+     "id": "5d3lHU3fjjM",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "My Favorite...Gas Station?!",
+     "id": "vERaeO11ioE",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "The Geology of Mars: Crash Course Geology #25",
+     "id": "TMTLNFv5MQE",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Fall of the Last Zulu King",
+     "id": "HfaO94_KZ3c",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية الحروف الإنجليزية للأطفال بطريقة سهلة و ممتعة",
+     "id": "FcxADJ6USq8",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Relaxing Counting Stories for Kids | Learn to Count for Kids | Number Cartoon | Numberblocks",
+     "id": "pVE8Ys7XzB8",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "🔴 LIVE! 24 Hours of 5 Minute Stories Livestream 🐼🐧🐵 | Nat Geo Kids",
+     "id": "DX5rO93zXhI",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Mosquitoes for Kids",
+     "id": "bO9KRns4i2k",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "MOVEMENT PARTY Without Leaving Home 🏃🦘🤖 Active Break for Kids",
+     "id": "UFMd5JSGasE",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "10 Interesting Facts About Polar Bears for Children: Learn About Polar Bears for Kids - FreeSchool",
+     "id": "PmFP4K8-3NA",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Winter Solstice  DIY Activity",
+     "id": "1TR6vgyhyR8",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المرحلة الثانوية - السنة الثالثة المسار العام - الخميس - الأسبوع الثامن عشر - الفصل الأول",
+     "id": "4osMg9Fm7Js",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "المراجعة العامة | العلوم | الصف الثاني الإعدادي",
+     "id": "XgDhQpO4XEk",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "How to use Since & For? - Asmaa El Gendy | Nafham",
+     "id": "zNm--7wNjos",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "The Big Bang theory (part 3) | Earth and space science | Khan Academy",
+     "id": "jDPkBJuuD2M",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "What Are Fractions? - Math Antics",
+     "id": "I1u3pM9g9o8",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Dentro de la membrana celular",
+     "id": "qLq0VRa7RFI",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Meet the Chinchillas!",
+     "id": "8zl80bJSBVw",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "Why We Thank Our Veterans!",
+     "id": "OCLto5d9DLw",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "Why Does Congress Skew Older Than the Public?: Crash Course US Government #8",
+     "id": "DC5l7pXDQVo",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Real Story of the Mongolian Singing Dunes",
+     "id": "kGvF7ATAqoo",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "🍕 أنشودة البيتزا للأطفال - ماما #بيتزا | Mama #Pizza Song",
+     "id": "j-eKoiNRdbM",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Tall Tales to Watch Whilst You Eat | Learn to Count for Kids | Number Cartoon | Numberblocks",
+     "id": "nQuzUw_GHM0",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "Got a camera for Christmas? Here's how it works! | How Things Work | Nat Geo Kids",
+     "id": "wrd0CNxz2nY",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Historical Events in February",
+     "id": "LAdYBEc61AA",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "Calm before Bed 🧘 Relaxation for Kids 💤",
+     "id": "WKhgmRKy_2o",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "The Louisiana Purchase for Kids: Facts About the Louisiana Purchase for Children - FreeSchool",
+     "id": "TCCP4MCy0Ck",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Generation Genius Student Share Links",
+     "id": "gAwGfko7yzU",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المرحلة الثانوية – السنة الثالثة المسار الشرعي - الخميس - الأسبوع الثامن عشر - الفصل الأول",
+     "id": "PWtnbM4VheM",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "General Revision | Math | الصف الأول الإعدادي",
+     "id": "XIKP-zXQaE0",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "How to use Since & For? - Asmaa El Gendy | Nafham",
+     "id": "-TvjjxvB2PY",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "The Big Bang theory (part 2) | Earth and space science | Khan Academy",
+     "id": "B1-F4e4dPyM",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Arc Length - Math Antics Extras",
+     "id": "oL_Vf9fYCpg",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Deriva genética",
+     "id": "a8ggEFva76o",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Beaver Road Trip!",
+     "id": "UX-F2xymMH8",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "I Did Early Voting This Week!",
+     "id": "ujFVBY41_nE",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "How Humans Changed the Earth: Crash Course Geology #24",
+     "id": "GJrG2AxmD3g",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "Why These Nuns Cut off Their Noses and Lips",
+     "id": "AcjDyzYcIkc",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "ماما بيتزا | أغنية البيتزا للأطفال 🍕 | Mama Pizza Song",
+     "id": "nuVvWZq2Gm8",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Merry Christmas From the Numberblocks! | Learn to Count for Kids Compilation | Numberblocks",
+     "id": "wt8Oav74Hpk",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "Ordering pizza at the top of the world?! | Weird But True! | Nat Geo Kids",
+     "id": "GjzySo5eTAo",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Groundhog Day Fun Facts",
+     "id": "xF-vKX2wE7s",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "ABC Song for Kids 🎶🔤 Letters, Sounds, and Words from A to Z",
+     "id": "4eYb5pG0xPQ",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "All About Reindeer or Caribou for Kids: Reindeer Facts and Information for Children - FreeSchool",
+     "id": "ul0O3qYXSRQ",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Coffee filter snowflake : Winter  STEM Activity",
+     "id": "vqbnnmPuM68",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المرحلة الثانوية – السنة الثالثة مسار علوم الحاسب والهندسة - الخميس - الأسبوع الثامن عشر -",
+     "id": "2H6LB72Yp0o",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "المراجعة العامة | الرياضيات | الصف الأول الإعدادي",
+     "id": "nOngNKr7zWQ",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "What Do GOOD Writers Do? (Golden Tip!) - Sarah Botros | Nafham",
+     "id": "AdaMvHL_cWs",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "The Big Bang theory (part 1) | Earth and space science | Khan Academy",
+     "id": "6dO5Z6BcQCA",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Symmetry - Math Antics",
+     "id": "QHq3CSoal0I",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Selección natural",
+     "id": "SnJ6MRSS15Y",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Animal Camp Fun!!",
+     "id": "grg_wUY1F_o",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "Fun Social Studies Lessons | Election Day, the Constitution & More!",
+     "id": "_0e4Obl6BbU",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "Religion, Politics, and Sex Ed, Oh My! Crash Course’s Approach to Taboo Topics",
+     "id": "Fz8QARYt5Js",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "When Death Was a Relief",
+     "id": "205swuI0JlY",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية البعوضة | أغاني تعليمية ممتعة للأطفال | Mosquito Song",
+     "id": "ayuWpubmc0Y",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "We're Making Christmas Magical - Full Song | Learn to Count for Kids Compilation | Numberblocks",
+     "id": "sxX8uOr8190",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "Baby Animals Down Under Full Episode | Sea Turtles, Penguins and More Island Babies! | Nat Geo Kids",
+     "id": "AYa93m-LH4c",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Food Web for Kids",
+     "id": "ZD_DCzbtDOc",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "Letter J 🐆🎵 The New ABCs from Smile and Learn",
+     "id": "pDor6rMyWQk",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "Exploring the Grand Canyon for Children: Learn How the Grand Canyon was Formed for Kids - FreeSchool",
+     "id": "zta2y7cAMDk",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Coffee filter Snowflake : Winter STEM Activity",
+     "id": "cbeidKrJGZw",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | التربية الفكرية / متوسط و تأهيلي - الخميس - الأسبوع الثامن عشر - الفصل الدراسي الأول",
+     "id": "5tCKeZyy33g",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "General Revision | Math | الصف االثاني الإعدادي",
+     "id": "8PSyiVDVjYI",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "What Do GOOD Writers Do? (Golden Tip!) - Sarah Botros | Nafham",
+     "id": "Ag3evBP7b8s",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "More Than a Score - A first look at Khan Academy’s Interim Assessments",
+     "id": "FXdiJ5iTREI",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Division: Remainders vs. Decimals - Math Antics Extras",
+     "id": "LEsLbfMr0mw",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Reproducción sexual y asexual",
+     "id": "1atxh2J95mg",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Bath & Breakfast with Stella the Caique",
+     "id": "liphTk4WhCU",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "A Tasty Snack That Hides Inside Pumpkins!",
+     "id": "YPdfBOMP5Ng",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "Crash Course World History Marathon • Full Series",
+     "id": "EQr_eJOFy4Q",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Most Ridiculous War Humans Ever Fought",
+     "id": "Qv5qQu0yMaU",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية البعوضة | أغاني تعليمية ممتعة للأطفال | Mosquito Song",
+     "id": "oiwCt_Hw-qo",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "What's My Number? | Numberblocks COURSE - Level 2, Orange (S5 E4)",
+     "id": "NSfCEC5LQm8",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "Wildest Animal Superpowers! | Compilation | Nat Geo Kids",
+     "id": "Kj-9AAgyX6E",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Dinos A to Z: Velociraptor",
+     "id": "PM2HOSKi7Qo",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "A Day on the Farm 🐄🐶 Song, Sounds, and Farm Vocabulary for Kids",
+     "id": "39RpbBvlMxo",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "10 Interesting Facts About Penguins for Children: Learn About Penguins for Kids - FreeSchool",
+     "id": "K-34rankRkw",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Toothpick and marshmallow igloo: Winter STEM Activity",
+     "id": "bvu2obROwIk",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | أول متوسط - الخميس - الأسبوع الثامن عشر - الفصل الدراسي الأول",
+     "id": "VyJ-1bAhFQQ",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "استخدام الذكاء الصناعي في مذاكرة الإنجليزي | أذاكر لأولادي إزاي؟! | الصف الثالث الإعدادي",
+     "id": "7rebiOdirPw",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "Double O! - Asmaa El Gendy | Nafham",
+     "id": "i71-qwP86Zc",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Would you let the Trojan horse in? 🐴",
+     "id": "yGViUTPZviU",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Math Antics - Dollars And Cents",
+     "id": "DbYbIB4m3RM",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Seguridad en el laboratorio de ciencias",
+     "id": "dBtFlKJCXRM",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Anteater Gets A Ball",
+     "id": "if1-YKBfFlk",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "Fun Science Lessons for Kids | Rocks, Space and More!",
+     "id": "g6OAQx1ynLo",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "The Quest for Stardust: Crash Course Lecture",
+     "id": "FcY4QW_lyYo",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "This Queen Used Visions to Defeat an Entire Army",
+     "id": "HRFH9NkIsWo",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية عجلات الباص و أصوات الحيوانات 🚌 | أغاني أطفال بالعربية | Wheels on the Bus",
+     "id": "Tn77t-wcigs",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "The Twelve Days of Christmas Numberblocks Special | Learn to Count | Number Cartoon | Numberblocks",
+     "id": "wjJv_mWhGAk",
+     "src": "Numberblocks • أرقام للأطفال"
+    },
+    {
+     "title": "Weird But True Full Episode Compilation | Wonders of Weird | Nat Geo Kids",
+     "id": "-BjDzzXXeao",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Dinos A to Z: Oviraptor",
+     "id": "cJFTw6o4knE",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "Good Manners for Kids 😇",
+     "id": "qC3nI0OlJ90",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "\"The Legend of Sleepy Hollow\" by Washington Irving: FreeSchool Abridged Classic - COMPLETE Audiobook",
+     "id": "1JUtviuiDMg",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Toothpick and Marshmallow Igloo: Winter STEM Activity",
+     "id": "4YT4eviMLDU",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المرحلة الثانوية - مسار علوم الحاسب والهندسة -السنة الثانية - الخميس - الأسبوع الثامن عشر",
+     "id": "YGesGMmMNNI",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "إزاي تشرح مادة العلوم للطلاب | دليل المعلم للصف الثالث الإعدادي",
+     "id": "hfDjur0FCik",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "Double O! - Asmaa El Gendy | Nafham",
+     "id": "53QvWKELCUQ",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Testing an engineering design | Middle school science | Khan Academy",
+     "id": "RHamb6fs1CQ",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Multiply and Divide by Powers of 10 - Math Antics Extras",
+     "id": "qJB19dAZPpY",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Regulación génica y el orden del operón",
+     "id": "iBWBeJgSTE8",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Romeo the African Grey Parrot",
+     "id": "mlpp2l1tzrE",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "What Is an Acorn's Cap Called?",
+     "id": "HIABLFc7EXA",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "Is Gerrymandering Getting Worse?: Crash Course US Government #7",
+     "id": "oJXxCfwkb-o",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Ninjas Didn't Exist",
+     "id": "bVc_xY6TWiY",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية عجلات الباص و أصوات الحيوانات 🚌 | أغاني أطفال بالعربية | Wheels on the Bus",
+     "id": "tMGPZPBDSuU",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "30 Seconds of Baby Polar Bears Meeting the World 🐻‍❄️ | Nat Geo Kids",
+     "id": "aoDwR5U0mYw",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Dinos A to Z: Nedoceratops",
+     "id": "t7SHusDrZSY",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "Jingle Bells 🎄 | Christmas Song for Kids (Full Version)",
+     "id": "srY-gjqmekI",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "Lions: Life in the Pride - the Social Structure of the Lion Family - FreeSchool",
+     "id": "0tpY3sH4YTU",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Cardboard Sled and Ramp Challenge",
+     "id": "5FlA_eFrhPo",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | ثالث متوسط - الخميس - الأسبوع الثامن عشر - الفصل الدراسي الأول",
+     "id": "2d6_1xodRKM",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "مراجعة على مادة الـ Science |  الصف الأول الإعدادي",
+     "id": "woboukenWHs",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "What Do GOOD Writers Do? (Using Senses) - Sarah Botros | Nafham",
+     "id": "NicUHvvITRE",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "💎 Gem Jam Warmup Song 🎵",
+     "id": "SQYHE0YDHH8",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "LCM: Prime Factorization Method - Math Antics Extras",
+     "id": "SXPsfr-Fnu4",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Microscopios y cómo usar un microscopio de luz",
+     "id": "1yfoEaFpN4o",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Chili Pepper Turns 15!",
+     "id": "1wXCamDs6Vc",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "How Do Pine Cones Help Grow New Trees?",
+     "id": "nXshD8Bz7Ac",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "How Geologists Can Tell if the World is Warming : Crash Course Geology #23",
+     "id": "y5RqfQvCaBY",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "How the Last Queen of Egypt Lost EVERYTHING",
+     "id": "WajgNhbbeHM",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية الألوان | أَلْوَانْ، أَلْوَانْ، أَلْوَانْ بِالإِنْجْلِيزِي كولورز  | Colors Song",
+     "id": "_0VWFm778vM",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "The Trojan War Started with... an Apple? | Greeking Out Podcast | S6 E1 FULL EP | Nat Geo Kids",
+     "id": "9EmA5J0VPW8",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Dinos A to Z: Mosasaur",
+     "id": "xrq9s-zHhCg",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "Who Eats Who? 🌿🦁 Living Things, Trophic Levels, and Food Relationships 🐊",
+     "id": "o0iEAPLjp9A",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "Egyptian Hieroglyphs and the Rosetta Stone: the Discovery of the Rosetta Stone for Kids - FreeSchool",
+     "id": "qmd6Izx2ZkA",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "What's Inside a K-8 Science and Math Lesson? | Generation Genius",
+     "id": "QmOrubeSKNA",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المرحلة الثانوية (السنة الأولى المشتركة) - الخميس - الأسبوع الثامن عشر - الفصل الدراسي الأول",
+     "id": "kSruoIE6m4s",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "مراجعة على مادة الرياضيات | الصف الثالث الإعدادي",
+     "id": "WbI5HM38B7M",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "What Do GOOD Writers Do? (Using Senses) - Sarah Botros | Nafham",
+     "id": "cPbf1jjHraY",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Explain Your Thinking - Khan Academy Interim Assessments",
+     "id": "BjsOyW1Frd8",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "LCM: Basic Method - Math Antics Extras",
+     "id": "Nu6AC6X3_E4",
+     "src": "Math Antics • رياضيات"
+    },
+    {
+     "title": "Paseo por la lista de reproducción (una revisión de biología)",
+     "id": "5GJmdGo8cz4",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "Goldie the Millipede!",
+     "id": "2k3whSmhVkk",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "Fall Lessons for Kids | Learn About Autumn and Fall Animals",
+     "id": "zmAmDi_leqg",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "How Big of a Problem is Voter Fraud?: Crash Course US Government #6",
+     "id": "2b-H-rxQ8m8",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Crazy Story of the Opium Wars",
+     "id": "mHeMzf-N7Rc",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية الألوان | كيف نقول أخضر بالإنجليزي؟ كيف نقول؟  | Colors Song - عالم ليلى",
+     "id": "pAe9Kr2s8as",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Kids React to the Cutest Winter Animals! | Nat Geo Kids",
+     "id": "iDzMCTovRWA",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Dinos A to Z: Leptoceratops",
+     "id": "FUljhr4TAs0",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "How to CALM NERVOUSNESS in Kids 😖🧘 Understanding Nervousness and Relaxation Methods for Kids",
+     "id": "6qpY0-Ks0yU",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "5 Characteristics of Living Organisms: Qualities of Living Things for Kids - FreeSchool",
+     "id": "Fu_8KkQagAk",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Bringing Science to Life: See Students in Action! | Generation Genius",
+     "id": "oAIxq6GuEMs",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المرحلة الثانوية - مسار إدارة الأعمال - السنة الثانية - الخميس - الأسبوع الثامن عشر",
+     "id": "MAnWraW2Xo8",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "مراجعة على مادة الرياضيات | الصف الثاني الإعدادي",
+     "id": "wtEsyZ2eBkw",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "Numbers in Spanish - Hebatullah Shoieb | Nafham",
+     "id": "lsJ17cFLZs8",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Watching a video can help a concept click. Practicing with questions can help make it stick.",
+     "id": "6Vw9rgcykcA",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Estructura y plegamiento de proteínas",
+     "id": "le03lIr3mAQ",
+     "src": "Amoeba Sisters • علوم"
+    },
+    {
+     "title": "A visit to Animal Wonders!",
+     "id": "-f3JCtTu--o",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "How Do Leaves Change Color in Fall?",
+     "id": "dN0rdptUfas",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "How do we Mine Minerals?: Crash Course Geology #22",
+     "id": "uJA1qZirWVc",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Bloody Origins of the Number Zero",
+     "id": "RSIsGomGZcc",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "اغنية الفواكه للاطفال - ف ف ف فواكه Fruits 🍎",
+     "id": "fkzLVY58a8M",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Flint the Dog Finds a New Home 🐶 | Roman to the Rescue | Nat Geo Kids",
+     "id": "9y8LqWBkNBI",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Dinos A to Z: Hadrosaurus",
+     "id": "GodwLzN0URo",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "Friendship and Respect for Kids 💛 Humor and Assertive Communication",
+     "id": "OAdTVn1rd_w",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "The Ancient Greek Creation Myth: The Origin of the Greek Gods - FreeSchool",
+     "id": "HuPGX8ycxlo",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Watch Students Explore Chemical Changes in the Classroom | Generation Genius",
+     "id": "9YuKmzOrrgk",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | ثاني متوسط - الخميس - الأسبوع الثامن عشر - الفصل الدراسي الأول",
+     "id": "Oq7n3HnPaP0",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "أسئلة مراجعة مهمة على مادة العلوم | الصف الرابع الابتدائي",
+     "id": "9t1ETDJ8pg8",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "Numbers in Spanish - Hebatullah Shoieb | Nafham",
+     "id": "jWtM4bFlmgk",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Creating a relative frequency table for one categorical variable | AP Statistics | Khan Academy",
+     "id": "xQSTwehQdCc",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Animal Wonders at IWFF Youth Matinees!",
+     "id": "5_4dVKGtseU",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "What Day Will Fall Begin?",
+     "id": "KRK3BmXvIR8",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "Is the Electoral College Broken?: Crash Course US Government #5",
+     "id": "9Q9WAe_aqPs",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Gold Nugget That Changed America Forever",
+     "id": "3lO0Jc1hQnE",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "اغنية الفواكه للاطفال - ف ف ف فواكه Fruits 🍎 | أغاني تعليمية ممتعة للأطفال",
+     "id": "_3-tzrRCSxE",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Palm trees in the north pole?! | Weird But True! Shorts | Nat Geo Kids",
+     "id": "cGD4Im8SanY",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Dinos A to Z: Giganotosaurus",
+     "id": "8AVCeuTwD4M",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "Words with the VOWELS 🐘 A E I O U 🐝 Vowels for Kids",
+     "id": "gqUKpXTSaNw",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "A FreeSchool Simplified Classic: Jane Eyre by Charlotte Brontë (Sample Chapter) - FreeSchool",
+     "id": "DV8RcGtVP9U",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Cardboard Sled and Ramp Challenge: WInter STEM Activity",
+     "id": "NTKzmiwnfyQ",
+     "src": "Generation Genius • علوم ورياضيات"
+    },
+    {
+     "title": "مباشر | المرحلة الثانوية - المسار الشرعي - السنة الثانية - الخميس - الأسبوع الثامن عشر",
+     "id": "4DrMD8MfA38",
+     "src": "عين دروس • وزارة التعليم السعودية"
+    },
+    {
+     "title": "راجع وحل أهم المسائل على مادة الرياضيات | الصف الخامس الابتدائي",
+     "id": "tlzv90LG-FQ",
+     "src": "مدرستنا • وزارة التعليم المصرية"
+    },
+    {
+     "title": "What Do GOOD Writers Do? (Figurative Language) - Sarah Botros | Nafham",
+     "id": "P4AmwRoPqxs",
+     "src": "نفهم • دروس مدرسية"
+    },
+    {
+     "title": "Classifying discrete and continuous variables | AP Statistics | Khan Academy",
+     "id": "OnnWywg0q3Y",
+     "src": "خان أكاديمي • رياضيات وعلوم"
+    },
+    {
+     "title": "Our Guinea Pig Herd!",
+     "id": "d4TxBMG4Sgk",
+     "src": "SciShow Kids • علوم للأطفال"
+    },
+    {
+     "title": "Exciting Social Studies Lessons | The Constitution, Landmarks, & More",
+     "id": "OllsJCAeVN8",
+     "src": "Homeschool Pop • دروس مدرسية"
+    },
+    {
+     "title": "What is Geothermal Energy?: Crash Course Geology #21",
+     "id": "9-JFgpMIb_I",
+     "src": "CrashCourse • دروس"
+    },
+    {
+     "title": "The Final Days of Louis XIV",
+     "id": "bIwX4QuL90k",
+     "src": "Kurzgesagt • علوم"
+    },
+    {
+     "title": "أغنية الخضروات للأطفال 🥕🥔🍅",
+     "id": "QdUuik85Sp0",
+     "src": "تعلم مع زكريا • أطفال"
+    },
+    {
+     "title": "Kids React to the Cutest Winter Animals! | Nat Geo Kids",
+     "id": "42O2Kr_FUaM",
+     "src": "Nat Geo Kids • علوم للأطفال"
+    },
+    {
+     "title": "ASL Dinos A to Z: Fukuisaurus",
+     "id": "SvJE2uBSV80",
+     "src": "Learn Bright • دروس مدرسية"
+    },
+    {
+     "title": "VOWEL Sounds 🗣️ A E I O U 🗣️ Vowels for Kids",
+     "id": "CnMo25ZgPt8",
+     "src": "Smile and Learn • تعليم أطفال"
+    },
+    {
+     "title": "All About Sea Lions for Kids: Sea Lion Facts and Information for Children - FreeSchool",
+     "id": "jZlral-M38w",
+     "src": "Free School • تعليم"
+    },
+    {
+     "title": "Real K-8 Science Experiments | Generation Genius",
+     "id": "nb0CD3GU5zE",
+     "src": "Generation Genius • علوم ورياضيات"
+    }
+   ]
   },
   "النجمة الحمراء إخبارية": {
    "short": "إخبارية",
