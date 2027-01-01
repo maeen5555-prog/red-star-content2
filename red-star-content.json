@@ -1,5 +1,5 @@
 {
- "version": 23,
+ "version": 24,
  "updated": "2027-01-01",
  "channels": [
   {
@@ -43,6 +43,12 @@
    "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
    "g": "باقة النجمة الحمراء",
    "src": "بث الكويت الرياضية الرسمي"
+  },
+  {
+   "name": "النجمة الحمراء أناشيد",
+   "url": "https://www.youtube.com/watch?v=r36ewa81nwI",
+   "g": "باقة النجمة الحمراء",
+   "src": "بث طيور الجنة الرسمي المباشر للأناشيد الإسلامية"
   },
   {
    "name": "AL24 الإخبارية",
