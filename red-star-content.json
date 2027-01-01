@@ -1,5 +1,5 @@
 {
- "version": 28,
+ "version": 29,
  "updated": "2027-01-01",
  "channels": [
   {
@@ -55,6 +55,12 @@
    "url": "https://www.youtube.com/watch?v=lO13LF0vMUI",
    "g": "باقة النجمة الحمراء",
    "src": "دروس مدرسية رسمية وموثوقة • عين دروس ومدرستنا ونفهم وخان أكاديمي وغيرها"
+  },
+  {
+   "name": "النجمة الحمراء أفلام",
+   "url": "https://www.youtube.com/watch?v=wr5zRWet_Kg",
+   "g": "باقة النجمة الحمراء",
+   "src": "أفلام إسلامية وتاريخية مرتبة • عمر المختار ثم محمد الفاتح"
   },
   {
    "name": "النجمة الحمراء إخبارية",
@@ -17517,6 +17523,175 @@
      "title": "Real K-8 Science Experiments | Generation Genius",
      "id": "nb0CD3GU5zE",
      "src": "Generation Genius • علوم ورياضيات"
+    }
+   ]
+  },
+  "النجمة الحمراء أفلام": {
+   "short": "أفلام",
+   "tag": "عمر المختار • محمد الفاتح • تاريخي",
+   "mode": "playlist",
+   "items": [
+    {
+     "id": "wr5zRWet_Kg",
+     "title": "عمر المختار • أسد الصحراء (مدبلج)",
+     "src": "الهيبة TV",
+     "kind": "film"
+    },
+    {
+     "id": "hoTJWRk3l9U",
+     "title": "محمد الفاتح • فتح القسطنطينية (آلاء للإنتاج الفني)",
+     "src": "مكتبة النور للطفل المسلم",
+     "kind": "film"
+    },
+    {
+     "id": "TGfxXJgw_WE",
+     "title": "أصحاب الكهف",
+     "src": "Salam Media Arabic | سلام ميديا",
+     "kind": "film"
+    },
+    {
+     "id": "ZJ9IY7VAGvQ",
+     "title": "أمير الدهاء",
+     "src": "شهرزاد ch",
+     "kind": "film"
+    },
+    {
+     "id": "Ncs37_B8aZc",
+     "title": "الرسالة",
+     "src": "SHRX • Datu Muhaimen TV",
+     "kind": "film"
+    },
+    {
+     "id": "2dUGXv6aYnA",
+     "title": "الشيماء",
+     "src": "Hekayat Aflam - حكايات أفلام",
+     "kind": "film"
+    },
+    {
+     "id": "vOoIHSIJDT0",
+     "title": "القادسية",
+     "src": "امبارح و النهاردة—Today And Yesterday",
+     "kind": "film"
+    },
+    {
+     "id": "KL9viSYxrBY",
+     "title": "الكنز",
+     "src": "Rotana Cinema - روتانا سينما",
+     "kind": "film"
+    },
+    {
+     "id": "mwlAMl50d-E",
+     "title": "الكنز: الحقيقة والخيال",
+     "src": "Rotana Cinema KSA",
+     "kind": "film"
+    },
+    {
+     "id": "XVK1Y19ZG64",
+     "title": "المماليك",
+     "src": "MelodyAflam - ميلودي أفلام",
+     "kind": "film"
+    },
+    {
+     "id": "u3rH0HRdPdk",
+     "title": "الناصر صلاح الدين",
+     "src": "Hekayat Aflam - حكايات أفلام",
+     "kind": "film"
+    },
+    {
+     "id": "8TnVis08PA0",
+     "title": "بلال مؤذن الرسول",
+     "src": "ماسبيرو دراما",
+     "kind": "film"
+    },
+    {
+     "id": "l7Xo_bMIdqI",
+     "title": "خالد بن الوليد",
+     "src": "بانة للإنتاج الفني والتوزيع | Bana for Art Production & Distribution",
+     "kind": "film"
+    },
+    {
+     "id": "xVes0NEbyXU",
+     "title": "رابعة العدوية",
+     "src": "PMG افلام",
+     "kind": "film"
+    },
+    {
+     "id": "Q7GPrdL8mfI",
+     "title": "صقر قريش",
+     "src": "Cinema ON ",
+     "kind": "film"
+    },
+    {
+     "id": "q-pRMQfMoAo",
+     "title": "ظهور الإسلام",
+     "src": "aflamk - افلامك",
+     "kind": "film"
+    },
+    {
+     "id": "UuWiJMxZnec",
+     "title": "عنتر بن شداد",
+     "src": "Hekayat Aflam - حكايات أفلام",
+     "kind": "film"
+    },
+    {
+     "id": "qQpbW3_sne8",
+     "title": "فارس بني حمدان",
+     "src": "Hekayat Aflam - حكايات أفلام",
+     "kind": "film"
+    },
+    {
+     "id": "OjCac5_3d-I",
+     "title": "فتح الأندلس",
+     "src": "مكتبة النور للطفل المسلم",
+     "kind": "film"
+    },
+    {
+     "id": "jzU3dIlt8JU",
+     "title": "فجر الإسلام",
+     "src": "Hespress TV | هسبريس ",
+     "kind": "film"
+    },
+    {
+     "id": "NVVipcEEHDQ",
+     "title": "ليلة القدر",
+     "src": "Aflam Pro - أفلام برو",
+     "kind": "film"
+    },
+    {
+     "id": "VfQU2eIHtKI",
+     "title": "محمد رسول الله",
+     "src": "Salam Media Arabic | سلام ميديا",
+     "kind": "film"
+    },
+    {
+     "id": "EzjBHv2h7P8",
+     "title": "من عظماء الإسلام",
+     "src": "Aflam Pro - أفلام برو",
+     "kind": "film"
+    },
+    {
+     "id": "zRLRV49Dn-s",
+     "title": "هارون الرشيد",
+     "src": " Golden Line for TV Production and Distribution",
+     "kind": "film"
+    },
+    {
+     "id": "9R1K2B4Bt7Y",
+     "title": "هجرة الرسول",
+     "src": "Aflam Pro - أفلام برو",
+     "kind": "film"
+    },
+    {
+     "id": "HHc6o7llan0",
+     "title": "وا إسلاماه",
+     "src": "Hekayat Aflam - حكايات أفلام",
+     "kind": "film"
+    },
+    {
+     "id": "EZ-w5yhEXrM",
+     "title": "يوسف الصديق",
+     "src": "Salam Media Arabic | سلام ميديا",
+     "kind": "film"
     }
    ]
   },
